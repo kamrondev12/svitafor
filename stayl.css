@@ -1,0 +1,65 @@
+
+
+
+.x {
+    text-align: center;
+    margin-top: 50px;
+}
+
+
+.div {
+    background-color: black;
+    height: 350px;
+    width: 150px;
+    margin: auto;
+    border-radius: 20px;
+    padding-top: 20px;
+}
+
+ 
+.lampoch{
+    height: 80px;
+    width: 80px;
+    margin: 20px auto;
+    border-radius: 50%;
+    
+    background-color: gray;
+    }
+
+    .p{
+     height: 80px;
+    width: 80px;
+    margin: 20px auto;
+    border-radius: 50%;
+    background-color: #333;
+    
+    
+    }
+
+
+    .l{
+        height: 80px;
+    width: 80px;
+    margin: 20px auto;
+    border-radius: 50%;
+    
+    background-color: gray;
+    }
+
+
+#qizil {
+    background-color: red;
+}
+
+#sariq {
+    background-color: yellow;
+}
+
+#yashil {
+    background-color: green;
+}
+
+body{
+    background-color: rgb(8, 255, 8);
+}       
+
